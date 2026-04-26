@@ -186,7 +186,7 @@ function NeverLose:CreateMenuIcon(config)
     screenGui.ResetOnSpawn = false
     screenGui.Parent = game:GetService("CoreGui")
     
-    local iconFrame = Instance.new("Frame")
+    local iconFrame = Instance.new("ImageButton")
     iconFrame.Name = "IconFrame"
     iconFrame.Size = UDim2.new(0, config.Size or 48, 0, config.Size or 48)
     iconFrame.Position = UDim2.new(0, 20, 0.5, -24)
