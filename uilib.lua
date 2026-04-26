@@ -1,5 +1,5 @@
 -- NeverLose UI Library - Full Implementation
--- Load via: local NeverLose = loadstring(game:HttpGet('PATH_TO_FILE'))()
+-- test
 
 local NeverLose = {}
 NeverLose.Version = "1.0.0"
